@@ -73,7 +73,7 @@ export default function CaseDetail() {
           <h2 className="text-2xl font-bold text-white mb-4">Case não encontrado</h2>
           <p className="text-gray-400 mb-8">{error}</p>
           <Link to={createPageUrl("Cases")}>
-            <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+            <Button className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
               <ArrowLeft className="mr-2 h-4 w-4" />
               Voltar aos Cases
             </Button>
@@ -105,7 +105,7 @@ export default function CaseDetail() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
             >
-              <Badge className="mb-4 bg-blue-600/20 text-blue-400 border-blue-600/20">
+              <Badge className="mb-4 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
                 {caseData.category}
               </Badge>
 
@@ -156,7 +156,7 @@ export default function CaseDetail() {
               className="relative"
             >
               {caseData.image_url && (
-                <div className="aspect-video rounded-2xl overflow-hidden">
+                <div className="aspect-video rounded-xl overflow-hidden">
                   <img
                     src={caseData.image_url}
                     alt={caseData.title}
@@ -172,7 +172,7 @@ export default function CaseDetail() {
 
       {/* Results */}
       {caseData.results && caseData.results.length > 0 && (
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -223,7 +223,7 @@ export default function CaseDetail() {
               >
                 <Card className="service-card h-full">
                   <CardContent className="p-8">
-                    <div className="w-12 h-12 bg-red-600 rounded-2xl flex items-center justify-center mb-6">
+                    <div className="w-12 h-12 bg-red-600 rounded-xl flex items-center justify-center mb-6">
                       <Target className="h-6 w-6 text-white" />
                     </div>
                     <h3 className="text-2xl font-bold text-white mb-6">O Desafio</h3>
@@ -242,7 +242,7 @@ export default function CaseDetail() {
               >
                 <Card className="service-card h-full">
                   <CardContent className="p-8">
-                    <div className="w-12 h-12 bg-green-600 rounded-2xl flex items-center justify-center mb-6">
+                    <div className="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mb-6">
                       <CheckCircle className="h-6 w-6 text-white" />
                     </div>
                     <h3 className="text-2xl font-bold text-white mb-6">A Solução</h3>
@@ -267,7 +267,7 @@ export default function CaseDetail() {
             >
               <Card className="service-card">
                 <CardContent className="p-12 text-center">
-                  <Quote className="h-12 w-12 text-blue-400 mx-auto mb-8" />
+                  <Quote className="h-12 w-12 text-[#a99ced] mx-auto mb-8" />
                   <p className="text-xl text-gray-300 leading-relaxed mb-8 italic">
                     "{caseData.testimonial.text}"
                   </p>
@@ -296,14 +296,14 @@ export default function CaseDetail() {
       )}
 
       {/* CTA */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
         <div className="max-w-7xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="glass-effect rounded-3xl p-12"
+            className="glass-effect rounded-2xl p-12"
           >
-            <Zap className="h-16 w-16 text-yellow-400 mx-auto mb-6" />
+            <Zap className="h-16 w-16 text-[#b9aef2] mx-auto mb-6" />
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Pronto para seu <span className="gradient-text">Próximo Sucesso</span>?
             </h2>
@@ -313,7 +313,7 @@ export default function CaseDetail() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to={createPageUrl("Contact")}>
-                <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg px-8">
+                <Button size="lg" className="w-full sm:w-auto bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg px-8">
                   Iniciar Meu Projeto
                   <ExternalLink className="ml-2 h-5 w-5" />
                 </Button>

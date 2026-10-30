@@ -24,21 +24,21 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <Badge className="mb-6 bg-blue-600/20 text-blue-400 border-blue-600/20">
-              ⚡ IA + Automação para Resultados Reais
+            <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
+              IA + Automação para Resultados Reais
             </Badge>
 
-            <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6">
               Multiplique suas Vendas com a <span className="gradient-text">IA + Automação</span> da Octopuzz
             </h1>
 
-            <p className="text-xl text-gray-400 mb-8 leading-relaxed">
+            <p className="text-lg text-gray-400 mb-8 leading-relaxed max-w-xl">
               Nossas soluções de IA e automação são desenhadas para otimizar processos, reduzir custos e acelerar seu crescimento. Resultados visíveis em poucas semanas.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-4">
               <Link to={createPageUrl("Contact")}>
-                <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg px-8">
+                <Button size="lg" className="w-full sm:w-auto bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg px-8">
                   Fale com um Especialista Hoje
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
@@ -51,20 +51,19 @@ export default function HeroSection() {
                 </Button>
               </Link>
             </div>
-            <p className="text-sm text-yellow-400 mb-12">🚨 Vagas limitadas para novos projetos este mês.</p>
 
             {/* Trust Indicators */}
             <div className="flex flex-wrap items-center gap-8 text-sm text-gray-400">
               <div className="flex items-center gap-2">
-                <Shield className="h-5 w-5 text-green-500" />
+                <Shield className="h-5 w-5 text-[#8f7de0]" />
                 <span>Soluções Seguras</span>
               </div>
               <div className="flex items-center gap-2">
-                <Zap className="h-5 w-5 text-yellow-500" />
+                <Zap className="h-5 w-5 text-[#8f7de0]" />
                 <span>Implementação Rápida</span>
               </div>
               <div className="flex items-center gap-2">
-                <Users className="h-5 w-5 text-blue-500" />
+                <Users className="h-5 w-5 text-[#8f7de0]" />
                 <span>Suporte Especializado</span>
               </div>
             </div>

@@ -73,7 +73,7 @@ export default function Cases() {
         </div>
 
         <div className="relative max-w-7xl mx-auto text-center">
-          <Badge className="mb-6 bg-green-600/20 text-green-400 border-green-600/20">
+          <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
             Cases de Sucesso
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
@@ -87,7 +87,7 @@ export default function Cases() {
       </section>
 
       {/* Achievement Stats */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {achievements.map((achievement, index) => (
@@ -100,7 +100,7 @@ export default function Cases() {
               >
                 <Card className="service-card h-full">
                   <CardContent className="p-8">
-                    <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <div className="w-16 h-16 bg-[#6A55BC] rounded-xl flex items-center justify-center mx-auto mb-4">
                       <achievement.icon className="h-8 w-8 text-white" />
                     </div>
                     <div className="text-4xl font-bold gradient-text mb-2">
@@ -163,7 +163,7 @@ export default function Cases() {
                 Estamos preparando histórias incríveis de transformação digital.
               </p>
               <Link to={createPageUrl("Contact")}>
-                <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+                <Button className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
                   Seja Nosso Próximo Case
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
@@ -188,14 +188,14 @@ export default function Cases() {
                           alt={caseStudy.title}
                           className="w-full h-full object-cover min-h-[400px]"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-purple-600/20"></div>
+                        <div className="absolute inset-0 bg-transparent"></div>
                       </div>
 
                       <CardContent className={`p-8 lg:p-12 flex flex-col justify-center ${
                         index % 2 === 1 ? 'lg:col-start-1' : ''
                       }`}>
                         <div className="mb-6">
-                          <Badge className="mb-4 bg-blue-600/20 text-blue-400 border-blue-600/20">
+                          <Badge className="mb-4 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
                             {caseStudy.category}
                           </Badge>
                           <h3 className="text-3xl font-bold text-white mb-4">
@@ -220,7 +220,7 @@ export default function Cases() {
                           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
                             {caseStudy.results.slice(0, 3).map((result, idx) => (
                               <div key={idx} className="text-center p-4 glass-effect rounded-xl">
-                                <TrendingUp className="h-8 w-8 text-blue-400 mx-auto mb-2" />
+                                <TrendingUp className="h-8 w-8 text-[#a99ced] mx-auto mb-2" />
                                 <div className="text-2xl font-bold gradient-text">{result.value}</div>
                                 <div className="text-sm text-gray-400">{result.metric}</div>
                               </div>
@@ -234,7 +234,7 @@ export default function Cases() {
                             Duração: {caseStudy.duration}
                           </div>
                           <Link to={createPageUrl("CaseDetail") + `?case=${caseStudy.slug}`}>
-                            <Button variant="outline" className="border-blue-600 text-blue-400 hover:bg-blue-600/20">
+                            <Button variant="outline" className="border-blue-600 text-[#a99ced] hover:bg-blue-600/20">
                               Ver Detalhes
                               <ArrowRight className="ml-2 h-4 w-4" />
                             </Button>
@@ -291,7 +291,7 @@ export default function Cases() {
                     transition={{ delay: index * 0.1 }}
                     className="flex items-start space-x-4"
                   >
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 bg-[#6A55BC] rounded-xl flex items-center justify-center flex-shrink-0">
                       <item.icon className="h-6 w-6 text-white" />
                     </div>
                     <div>
@@ -318,7 +318,7 @@ export default function Cases() {
                     transformar seu negócio.
                   </p>
                   <Link to={createPageUrl("Contact")}>
-                    <Button className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg py-3">
+                    <Button className="w-full bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg py-3">
                       Iniciar Meu Projeto
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </Button>

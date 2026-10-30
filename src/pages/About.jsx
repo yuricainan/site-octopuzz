@@ -77,7 +77,7 @@ export default function About() {
 
         <div className="relative max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-6 bg-blue-600/20 text-blue-400 border-blue-600/20">
+            <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
               Sobre a Octopuzz
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold mb-6">
@@ -115,11 +115,11 @@ export default function About() {
               </p>
 
               <div className="grid grid-cols-2 gap-6">
-                <div className="glass-effect rounded-2xl p-6 text-center">
+                <div className="glass-effect rounded-xl p-6 text-center">
                   <div className="text-3xl font-bold gradient-text mb-2">10+</div>
                   <div className="text-sm text-gray-400">Anos de Mercado</div>
                 </div>
-                <div className="glass-effect rounded-2xl p-6 text-center">
+                <div className="glass-effect rounded-xl p-6 text-center">
                   <div className="text-3xl font-bold gradient-text mb-2">150+</div>
                   <div className="text-sm text-gray-400">Projetos Entregues</div>
                 </div>
@@ -132,7 +132,7 @@ export default function About() {
               className="relative"
             >
               <div className="aspect-square relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-purple-600/20 rounded-3xl blur-3xl"></div>
+                <div className="absolute inset-0 bg-transparent rounded-2xl blur-3xl"></div>
                 <img
                   src="https://supabase.octopuzz.com.br/storage/v1/object/public/site-assets/logo-icon.png"
                   alt="Octopuzz"
@@ -145,7 +145,7 @@ export default function About() {
       </section>
 
       {/* Values */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -166,7 +166,7 @@ export default function About() {
               >
                 <Card className="service-card h-full text-center hover:border-blue-500/40 transition-all duration-300">
                   <CardContent className="p-8">
-                    <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <div className="w-16 h-16 bg-[#6A55BC] rounded-xl flex items-center justify-center mx-auto mb-6">
                       <value.icon className="h-8 w-8 text-white" />
                     </div>
                     <h3 className="text-xl font-bold text-white mb-4">{value.title}</h3>
@@ -193,7 +193,7 @@ export default function About() {
 
           <div className="relative">
             {/* Timeline Line */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-blue-600 to-purple-600 rounded-full"></div>
+            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-[#6A55BC]/50 rounded-full"></div>
 
             <div className="space-y-12">
               {timeline.map((item, index) => (
@@ -215,7 +215,7 @@ export default function About() {
                   </div>
 
                   {/* Timeline dot */}
-                  <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full border-4 border-slate-900"></div>
+                  <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#6A55BC] rounded-full border-4 border-slate-900"></div>
                 </motion.div>
               ))}
             </div>
@@ -229,9 +229,9 @@ export default function About() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="glass-effect rounded-3xl p-12"
+            className="glass-effect rounded-2xl p-12"
           >
-            <Rocket className="h-16 w-16 text-blue-400 mx-auto mb-6" />
+            <Rocket className="h-16 w-16 text-[#a99ced] mx-auto mb-6" />
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Vamos <span className="gradient-text">Construir</span> o Futuro Juntos?
             </h2>
@@ -239,7 +239,7 @@ export default function About() {
               Junte-se a mais de 80 empresas que já transformaram seus negócios com a Octopuzz.
             </p>
             <Link to={createPageUrl("Contact")}>
-              <Button size="lg" className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg px-8">
+              <Button size="lg" className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg px-8">
                 Iniciar Meu Projeto
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>

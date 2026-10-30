@@ -89,8 +89,8 @@ export default function Contact() {
         </div>
 
         <div className="relative max-w-7xl mx-auto text-center">
-          <Badge className="mb-6 bg-green-600/20 text-green-400 border-green-600/20">
-            🚨 Consultoria Gratuita • Resposta em até 24h
+          <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
+            Consultoria Gratuita • Resposta em até 24h
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             Vamos <span className="gradient-text">Conversar</span>?
@@ -103,15 +103,15 @@ export default function Contact() {
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center gap-8 text-sm text-gray-400">
             <div className="flex items-center gap-2">
-              <Zap className="h-5 w-5 text-yellow-500" />
+              <Zap className="h-5 w-5 text-[#8f7de0]" />
               <span>Resposta Rápida</span>
             </div>
             <div className="flex items-center gap-2">
-              <Shield className="h-5 w-5 text-green-500" />
+              <Shield className="h-5 w-5 text-[#8f7de0]" />
               <span>Consultoria Gratuita</span>
             </div>
             <div className="flex items-center gap-2">
-              <Users className="h-5 w-5 text-blue-500" />
+              <Users className="h-5 w-5 text-[#8f7de0]" />
               <span>Equipe Especializada</span>
             </div>
           </div>
@@ -130,7 +130,7 @@ export default function Contact() {
                 <CardContent className="p-8">
                   {submitted ? (
                     <div className="text-center py-12">
-                      <CheckCircle className="h-16 w-16 text-green-500 mx-auto mb-6" />
+                      <CheckCircle className="h-16 w-16 text-[#8f7de0] mx-auto mb-6" />
                       <h3 className="text-2xl font-bold text-white mb-4">
                         Mensagem Enviada com Sucesso!
                       </h3>
@@ -140,7 +140,7 @@ export default function Contact() {
                       </p>
                       <Button
                         onClick={() => setSubmitted(false)}
-                        className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+                        className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white"
                       >
                         Enviar Nova Mensagem
                       </Button>
@@ -242,7 +242,7 @@ export default function Contact() {
                         <Button
                           type="submit"
                           disabled={isSubmitting}
-                          className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg py-3"
+                          className="w-full bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg py-3"
                         >
                           {isSubmitting ? (
                             "Enviando..."
@@ -256,7 +256,7 @@ export default function Contact() {
 
                         <p className="text-xs text-gray-500 text-center">
                           Ao enviar, você concorda com nossa{" "}
-                          <Link to={createPageUrl("Privacidade")} className="text-blue-400 hover:text-blue-300">
+                          <Link to={createPageUrl("Privacidade")} className="text-[#a99ced] hover:text-blue-300">
                             Política de Privacidade
                           </Link>.
                         </p>
@@ -286,7 +286,7 @@ export default function Contact() {
               <div className="space-y-6">
                 <Card className="service-card">
                   <CardContent className="p-6 flex items-center space-x-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-[#6A55BC] rounded-xl flex items-center justify-center">
                       <Phone className="h-6 w-6 text-white" />
                     </div>
                     <div>
@@ -298,7 +298,7 @@ export default function Contact() {
 
                 <Card className="service-card">
                   <CardContent className="p-6 flex items-center space-x-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-[#6A55BC] rounded-xl flex items-center justify-center">
                       <Mail className="h-6 w-6 text-white" />
                     </div>
                     <div>
@@ -310,7 +310,7 @@ export default function Contact() {
 
                 <Card className="service-card">
                   <CardContent className="p-6 flex items-center space-x-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-[#6A55BC] rounded-xl flex items-center justify-center">
                       <MapPin className="h-6 w-6 text-white" />
                     </div>
                     <div>
@@ -322,7 +322,7 @@ export default function Contact() {
 
                 <Card className="service-card">
                   <CardContent className="p-6 flex items-center space-x-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-[#6A55BC] rounded-xl flex items-center justify-center">
                       <Clock className="h-6 w-6 text-white" />
                     </div>
                     <div>
@@ -335,18 +335,18 @@ export default function Contact() {
               </div>
 
               {/* CTA Box */}
-              <Card className="service-card border-green-500/40">
+              <Card className="service-card border-[#6A55BC]/40">
                 <CardContent className="p-8 text-center">
-                  <CheckCircle className="h-12 w-12 text-green-400 mx-auto mb-4" />
+                  <CheckCircle className="h-12 w-12 text-[#b9aef2] mx-auto mb-4" />
                   <h4 className="text-xl font-bold text-white mb-4">
-                    🚀 Garantia de Resposta em 24h
+                    Garantia de Resposta em 24h
                   </h4>
                   <p className="text-gray-400 text-sm mb-6">
                     Nossa equipe comercial entrará em contato em até 24 horas
                     para agendar sua demonstração gratuita.
                   </p>
-                  <div className="text-sm text-green-400 font-medium">
-                    ✅ Consultoria gratuita inclusa
+                  <div className="text-sm text-[#b9aef2] font-medium">
+                    Consultoria gratuita inclusa
                   </div>
                 </CardContent>
               </Card>

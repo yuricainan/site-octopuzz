@@ -76,7 +76,7 @@ export default function Home() {
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-blue-600/20 text-blue-400 border-blue-600/20">
+            <Badge className="mb-4 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
               Nossos Serviços
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -99,7 +99,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <Badge className="mb-4 bg-purple-600/20 text-purple-400 border-purple-600/20">
+              <Badge className="mb-4 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
                 Nossos Diferenciais
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -146,7 +146,7 @@ export default function Home() {
               </div>
 
               <Link to={createPageUrl("About")}>
-                <Button size="lg" className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+                <Button size="lg" className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
                   Conheça Nossa Metodologia
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
@@ -155,8 +155,8 @@ export default function Home() {
 
             <div className="relative">
               <div className="aspect-square relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-purple-600/20 rounded-3xl blur-3xl"></div>
-                <div className="relative glass-effect rounded-3xl p-8 h-full flex items-center justify-center">
+                <div className="absolute inset-0 bg-transparent rounded-2xl blur-3xl"></div>
+                <div className="relative glass-effect rounded-2xl p-8 h-full flex items-center justify-center">
                   <div className="grid grid-cols-2 gap-6 w-full">
                     {[
                       { icon: Trophy, label: "Projetos Entregues", value: "150+" },
@@ -171,7 +171,7 @@ export default function Home() {
                         transition={{ delay: index * 0.1 }}
                         className="text-center p-4 rounded-xl bg-slate-800/50"
                       >
-                        <stat.icon className="h-8 w-8 text-blue-400 mx-auto mb-2" />
+                        <stat.icon className="h-8 w-8 text-[#a99ced] mx-auto mb-2" />
                         <div className="text-2xl font-bold gradient-text">{stat.value}</div>
                         <div className="text-sm text-gray-400">{stat.label}</div>
                       </motion.div>

@@ -145,7 +145,7 @@ export default function Services() {
         </div>
 
         <div className="relative max-w-7xl mx-auto text-center">
-          <Badge className="mb-6 bg-blue-600/20 text-blue-400 border-blue-600/20">
+          <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
             Nossos Serviços
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
@@ -176,7 +176,7 @@ export default function Services() {
                 }`}>
                   {service.popular && (
                     <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                      <Badge className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white">
+                      <Badge className="bg-[#6A55BC] text-white">
                         <Star className="w-3 h-3 mr-1" />
                         Mais Popular
                       </Badge>
@@ -185,7 +185,7 @@ export default function Services() {
 
                   <CardContent className="p-8 h-full flex flex-col">
                     <div className="mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center mb-4">
+                      <div className="w-16 h-16 bg-[#6A55BC] rounded-xl flex items-center justify-center mb-4">
                         <service.icon className="h-8 w-8 text-white" />
                       </div>
                       <h3 className="text-2xl font-bold mb-4 text-white">
@@ -212,7 +212,7 @@ export default function Services() {
                         {service.price}
                       </div>
                       <Link to={createPageUrl("Contact")}>
-                        <Button className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+                        <Button className="w-full bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
                           Quero Este Serviço
                           <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
@@ -227,7 +227,7 @@ export default function Services() {
       </section>
 
       {/* Process Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -248,11 +248,11 @@ export default function Services() {
                 className="text-center"
               >
                 <div className="relative mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full flex items-center justify-center mx-auto text-2xl font-bold text-white">
+                  <div className="w-16 h-16 bg-[#6A55BC] rounded-full flex items-center justify-center mx-auto text-2xl font-bold text-white">
                     {step.step}
                   </div>
                   {index < processSteps.length - 1 && (
-                    <div className="hidden lg:block absolute top-8 left-full w-full h-0.5 bg-gradient-to-r from-blue-600 to-purple-600"></div>
+                    <div className="hidden lg:block absolute top-8 left-full w-full h-0.5 bg-[#6A55BC]"></div>
                   )}
                 </div>
                 <h3 className="text-xl font-bold text-white mb-4">{step.title}</h3>
@@ -269,7 +269,7 @@ export default function Services() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="glass-effect rounded-3xl p-12"
+            className="glass-effect rounded-2xl p-12"
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Pronto para <span className="gradient-text">Começar</span>?
@@ -280,7 +280,7 @@ export default function Services() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to={createPageUrl("Contact")}>
-                <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg px-8">
+                <Button size="lg" className="w-full sm:w-auto bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg px-8">
                   Solicitar Demonstração
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>

@@ -78,7 +78,7 @@ export default function Blog() {
         </div>
 
         <div className="relative max-w-7xl mx-auto text-center">
-          <Badge className="mb-6 bg-blue-600/20 text-blue-400 border-blue-600/20">
+          <Badge className="mb-6 bg-[#6A55BC]/15 text-[#b9aef2] border-[#6A55BC]/30 uppercase tracking-wider text-[11px] font-semibold">
             Blog Octopuzz
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
@@ -160,7 +160,7 @@ export default function Blog() {
               </p>
               {posts.length === 0 && (
                 <Link to={createPageUrl("Contact")}>
-                  <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+                  <Button className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
                     Fale Conosco
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
@@ -198,7 +198,7 @@ export default function Blog() {
                           {categories.find(c => c.value === post.category)?.label || "Tecnologia"}
                         </Badge>
 
-                        <h3 className="text-xl font-bold text-white mb-3 line-clamp-2 group-hover:text-blue-400 transition-colors duration-300">
+                        <h3 className="text-xl font-bold text-white mb-3 line-clamp-2 group-hover:text-[#a99ced] transition-colors duration-300">
                           {post.title}
                         </h3>
 
@@ -227,7 +227,7 @@ export default function Blog() {
 
                         <Button
                           variant="ghost"
-                          className="w-full justify-between text-blue-400 hover:text-white hover:bg-blue-600/20 group-hover:bg-blue-600/20 p-0"
+                          className="w-full justify-between text-[#a99ced] hover:text-white hover:bg-blue-600/20 group-hover:bg-blue-600/20 p-0"
                         >
                           Ler Artigo
                           <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
@@ -243,14 +243,14 @@ export default function Blog() {
       </section>
 
       {/* Newsletter CTA */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600/10 to-purple-600/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/[0.025]">
         <div className="max-w-7xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="glass-effect rounded-3xl p-12"
+            className="glass-effect rounded-2xl p-12"
           >
-            <TrendingUp className="h-16 w-16 text-blue-400 mx-auto mb-6" />
+            <TrendingUp className="h-16 w-16 text-[#a99ced] mx-auto mb-6" />
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Fique por <span className="gradient-text">Dentro</span>
             </h2>
@@ -259,7 +259,7 @@ export default function Blog() {
               diretamente em seu e-mail.
             </p>
             <Link to={createPageUrl("Contact")}>
-              <Button size="lg" className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-lg px-8">
+              <Button size="lg" className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white text-lg px-8">
                 <Zap className="mr-2 h-5 w-5" />
                 Falar com Especialista
               </Button>

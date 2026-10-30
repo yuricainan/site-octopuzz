@@ -73,7 +73,7 @@ export default function Privacidade() {
             <h2 className="text-xl font-semibold text-white mb-3">6. Contato</h2>
             <p>
               Dúvidas sobre esta política ou sobre seus dados? Fale com a gente em{" "}
-              <a href="mailto:contato@octopuzz.com.br" className="text-blue-400 hover:text-blue-300">
+              <a href="mailto:contato@octopuzz.com.br" className="text-[#a99ced] hover:text-blue-300">
                 contato@octopuzz.com.br
               </a>.
             </p>

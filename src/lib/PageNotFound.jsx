@@ -23,7 +23,7 @@ export default function PageNotFound() {
 
         <div className="pt-6">
           <Link to="/">
-            <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+            <Button className="bg-[#6A55BC] hover:bg-[#7a66cc] text-white">
               <Home className="w-4 h-4 mr-2" />
               Voltar ao início
             </Button>
